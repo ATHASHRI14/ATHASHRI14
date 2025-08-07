@@ -1,5 +1,5 @@
 # 💫 About Me:
-Python, C <br>JAVA, JAVAscript<br><br>
+Python, C <br>JAVA, SQL <br><br>
 
 
 ## 🌐 Socials:
